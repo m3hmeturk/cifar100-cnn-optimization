@@ -1,0 +1,16 @@
+{
+  "model_name": "Model_6_CNN_Augmentation",
+  "test_loss": 3.121199369430542,
+  "test_accuracy": 0.4246000051498413,
+  "macro_precision": 0.44801937220359583,
+  "macro_recall": 0.4245999999999999,
+  "macro_f1": 0.4230401836565106,
+  "weighted_f1": 0.4230401836565105,
+  "total_params": 2192356,
+  "final_train_accuracy": 0.75142502784729,
+  "final_train_loss": 0.8310032486915588,
+  "final_val_accuracy": 0.4052000045776367,
+  "final_val_loss": 3.235067367553711,
+  "overfitting_gap": 0.3462250232696533,
+  "training_time_seconds": 11151.7
+}

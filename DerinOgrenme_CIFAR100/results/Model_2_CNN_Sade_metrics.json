@@ -1,0 +1,16 @@
+{
+  "model_name": "Model_2_CNN_Sade",
+  "test_loss": 5.940526485443115,
+  "test_accuracy": 0.4375999867916107,
+  "macro_precision": 0.4598451294857492,
+  "macro_recall": 0.43760000000000004,
+  "macro_f1": 0.4375888458415412,
+  "weighted_f1": 0.437588845841541,
+  "total_params": 2192356,
+  "final_train_accuracy": 0.9677249789237976,
+  "final_train_loss": 0.10093643516302109,
+  "final_val_accuracy": 0.4287000000476837,
+  "final_val_loss": 6.014421463012695,
+  "overfitting_gap": 0.5390249788761139,
+  "training_time_seconds": 265.3
+}

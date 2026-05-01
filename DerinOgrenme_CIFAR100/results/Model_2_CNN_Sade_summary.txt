@@ -1,0 +1,33 @@
+Model: "Model_2_CNN_Sade"
+_________________________________________________________________
+ Layer (type)                Output Shape              Param #   
+=================================================================
+ conv2d (Conv2D)             (None, 32, 32, 64)        1792      
+                                                                 
+ max_pooling2d (MaxPooling2D  (None, 16, 16, 64)       0         
+ )                                                               
+                                                                 
+ conv2d_1 (Conv2D)           (None, 16, 16, 128)       73856     
+                                                                 
+ max_pooling2d_1 (MaxPooling  (None, 8, 8, 128)        0         
+ 2D)                                                             
+                                                                 
+ conv2d_2 (Conv2D)           (None, 8, 8, 256)         295168    
+                                                                 
+ max_pooling2d_2 (MaxPooling  (None, 4, 4, 256)        0         
+ 2D)                                                             
+                                                                 
+ conv2d_3 (Conv2D)           (None, 4, 4, 256)         590080    
+                                                                 
+ conv2d_4 (Conv2D)           (None, 4, 4, 512)         1180160   
+                                                                 
+ global_average_pooling2d (G  (None, 512)              0         
+ lobalAveragePooling2D)                                          
+                                                                 
+ dense_5 (Dense)             (None, 100)               51300     
+                                                                 
+=================================================================
+Total params: 2,192,356
+Trainable params: 2,192,356
+Non-trainable params: 0
+_________________________________________________________________

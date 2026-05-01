@@ -1,0 +1,16 @@
+{
+  "model_name": "Model_4_CNN_Dropout",
+  "test_loss": 2.1245968341827393,
+  "test_accuracy": 0.478300005197525,
+  "macro_precision": 0.4957103060192064,
+  "macro_recall": 0.47830000000000006,
+  "macro_f1": 0.47849072879097704,
+  "weighted_f1": 0.47849072879097704,
+  "total_params": 2298084,
+  "final_train_accuracy": 0.5780249834060669,
+  "final_train_loss": 1.4973033666610718,
+  "final_val_accuracy": 0.4684000015258789,
+  "final_val_loss": 2.180788040161133,
+  "overfitting_gap": 0.10962498188018799,
+  "training_time_seconds": 270.5
+}

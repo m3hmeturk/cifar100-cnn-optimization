@@ -1,0 +1,16 @@
+{
+  "model_name": "Model_5_CNN_BatchNorm",
+  "test_loss": 3.24953031539917,
+  "test_accuracy": 0.534500002861023,
+  "macro_precision": 0.5419123286060278,
+  "macro_recall": 0.5345,
+  "macro_f1": 0.5301272796768953,
+  "weighted_f1": 0.5301272796768952,
+  "total_params": 2196004,
+  "final_train_accuracy": 0.9992250204086304,
+  "final_train_loss": 0.005675863940268755,
+  "final_val_accuracy": 0.5282999873161316,
+  "final_val_loss": 3.269449472427368,
+  "overfitting_gap": 0.4709250330924988,
+  "training_time_seconds": 343.4
+}

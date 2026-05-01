@@ -1,0 +1,16 @@
+{
+  "model_name": "Model_1_FCNN_Sade",
+  "test_loss": 4.09183406829834,
+  "test_accuracy": 0.21050000190734863,
+  "macro_precision": 0.212818927940394,
+  "macro_recall": 0.21050000000000002,
+  "macro_f1": 0.20670090153705967,
+  "weighted_f1": 0.20670090153705964,
+  "total_params": 1752356,
+  "final_train_accuracy": 0.44955000281333923,
+  "final_train_loss": 2.087061643600464,
+  "final_val_accuracy": 0.2053000032901764,
+  "final_val_loss": 4.10254430770874,
+  "overfitting_gap": 0.24424999952316284,
+  "training_time_seconds": 55.2
+}

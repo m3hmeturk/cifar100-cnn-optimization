@@ -1,0 +1,47 @@
+Model: "Model_4_CNN_Dropout"
+_________________________________________________________________
+ Layer (type)                Output Shape              Param #   
+=================================================================
+ conv2d_10 (Conv2D)          (None, 32, 32, 64)        1792      
+                                                                 
+ max_pooling2d_6 (MaxPooling  (None, 16, 16, 64)       0         
+ 2D)                                                             
+                                                                 
+ dropout (Dropout)           (None, 16, 16, 64)        0         
+                                                                 
+ conv2d_11 (Conv2D)          (None, 16, 16, 128)       73856     
+                                                                 
+ max_pooling2d_7 (MaxPooling  (None, 8, 8, 128)        0         
+ 2D)                                                             
+                                                                 
+ dropout_1 (Dropout)         (None, 8, 8, 128)         0         
+                                                                 
+ conv2d_12 (Conv2D)          (None, 8, 8, 256)         295168    
+                                                                 
+ max_pooling2d_8 (MaxPooling  (None, 4, 4, 256)        0         
+ 2D)                                                             
+                                                                 
+ dropout_2 (Dropout)         (None, 4, 4, 256)         0         
+                                                                 
+ conv2d_13 (Conv2D)          (None, 4, 4, 256)         590080    
+                                                                 
+ dropout_3 (Dropout)         (None, 4, 4, 256)         0         
+                                                                 
+ conv2d_14 (Conv2D)          (None, 4, 4, 512)         1180160   
+                                                                 
+ dropout_4 (Dropout)         (None, 4, 4, 512)         0         
+                                                                 
+ global_average_pooling2d_2   (None, 512)              0         
+ (GlobalAveragePooling2D)                                        
+                                                                 
+ dense_7 (Dense)             (None, 256)               131328    
+                                                                 
+ dropout_5 (Dropout)         (None, 256)               0         
+                                                                 
+ dense_8 (Dense)             (None, 100)               25700     
+                                                                 
+=================================================================
+Total params: 2,298,084
+Trainable params: 2,298,084
+Non-trainable params: 0
+_________________________________________________________________

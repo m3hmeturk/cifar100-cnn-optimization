@@ -1,0 +1,16 @@
+{
+  "model_name": "Model_3_CNN_L2_Regularization",
+  "test_loss": 2.7527616024017334,
+  "test_accuracy": 0.4674000144004822,
+  "macro_precision": 0.4826315975899221,
+  "macro_recall": 0.46740000000000004,
+  "macro_f1": 0.4604057030460865,
+  "weighted_f1": 0.4604057030460865,
+  "total_params": 2192356,
+  "final_train_accuracy": 0.6826249957084656,
+  "final_train_loss": 1.5990707874298096,
+  "final_val_accuracy": 0.44999998807907104,
+  "final_val_loss": 2.8161864280700684,
+  "overfitting_gap": 0.23262500762939453,
+  "training_time_seconds": 265.7
+}

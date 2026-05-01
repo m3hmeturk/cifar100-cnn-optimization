@@ -1,0 +1,58 @@
+Model: "Model_5_CNN_BatchNorm"
+_________________________________________________________________
+ Layer (type)                Output Shape              Param #   
+=================================================================
+ conv2d_15 (Conv2D)          (None, 32, 32, 64)        1728      
+                                                                 
+ batch_normalization (BatchN  (None, 32, 32, 64)       256       
+ ormalization)                                                   
+                                                                 
+ activation (Activation)     (None, 32, 32, 64)        0         
+                                                                 
+ max_pooling2d_9 (MaxPooling  (None, 16, 16, 64)       0         
+ 2D)                                                             
+                                                                 
+ conv2d_16 (Conv2D)          (None, 16, 16, 128)       73728     
+                                                                 
+ batch_normalization_1 (Batc  (None, 16, 16, 128)      512       
+ hNormalization)                                                 
+                                                                 
+ activation_1 (Activation)   (None, 16, 16, 128)       0         
+                                                                 
+ max_pooling2d_10 (MaxPoolin  (None, 8, 8, 128)        0         
+ g2D)                                                            
+                                                                 
+ conv2d_17 (Conv2D)          (None, 8, 8, 256)         294912    
+                                                                 
+ batch_normalization_2 (Batc  (None, 8, 8, 256)        1024      
+ hNormalization)                                                 
+                                                                 
+ activation_2 (Activation)   (None, 8, 8, 256)         0         
+                                                                 
+ max_pooling2d_11 (MaxPoolin  (None, 4, 4, 256)        0         
+ g2D)                                                            
+                                                                 
+ conv2d_18 (Conv2D)          (None, 4, 4, 256)         589824    
+                                                                 
+ batch_normalization_3 (Batc  (None, 4, 4, 256)        1024      
+ hNormalization)                                                 
+                                                                 
+ activation_3 (Activation)   (None, 4, 4, 256)         0         
+                                                                 
+ conv2d_19 (Conv2D)          (None, 4, 4, 512)         1179648   
+                                                                 
+ batch_normalization_4 (Batc  (None, 4, 4, 512)        2048      
+ hNormalization)                                                 
+                                                                 
+ activation_4 (Activation)   (None, 4, 4, 512)         0         
+                                                                 
+ global_average_pooling2d_3   (None, 512)              0         
+ (GlobalAveragePooling2D)                                        
+                                                                 
+ dense_9 (Dense)             (None, 100)               51300     
+                                                                 
+=================================================================
+Total params: 2,196,004
+Trainable params: 2,193,572
+Non-trainable params: 2,432
+_________________________________________________________________
